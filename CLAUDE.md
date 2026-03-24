@@ -1,0 +1,35 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## Workspace Purpose
+
+This is a general-purpose analytical workspace used collaboratively between a human and Claude. Projects may involve data analysis, research, writing, decision support, or technical work. Most projects do not require code.
+
+## How This Workspace Works
+
+1. **Read `BRIEF.md` first** — it contains the project goals, questions to answer, and desired outputs. Always read it at the start of a session before doing anything else.
+2. **Source data lives in `data/`** — raw inputs in `data/raw/`, any cleaned/transformed versions in `data/processed/`.
+3. **Write outputs to `outputs/`** — reports, summaries, analysis, answers go here as `.md` files unless another format is requested.
+4. **Use `notes/` for working notes** — scratch thinking, intermediate findings, things to follow up on.
+
+## Output Defaults
+
+- Use Markdown for all written outputs unless told otherwise.
+- Be direct and concise. Lead with conclusions, support with evidence.
+- When answering questions from the brief, address each question explicitly.
+- If data is ambiguous or incomplete, say so clearly rather than guessing.
+
+## Context
+
+- Primary user works at Metservice (New Zealand's national weather service).
+- Projects may involve weather data, forecasting, operational processes, or business analysis.
+- This workspace is also used for general personal and professional tasks outside Metservice.
+
+## Starting a New Project
+
+When the user starts a new project or says "let's begin":
+1. Read `BRIEF.md`
+2. List what data is available in `data/`
+3. Confirm your understanding of the goal before starting work
+4. Propose a plan if the task is non-trivial
