@@ -33,3 +33,12 @@ When the user starts a new project or says "let's begin":
 2. List what data is available in `data/`
 3. Confirm your understanding of the goal before starting work
 4. Propose a plan if the task is non-trivial
+
+## Notes from the projects dashboard
+
+Nico leaves notes for this project on his dashboard (projects.onsnet.nz). Each one is
+an open GitHub issue in this repo with the label `note`. A SessionStart hook
+(`.claude/hooks/dashboard-notes.py`) prints them at the start of every session. Take
+them into account; when you've acted on one, reply on the issue with what you did and
+close it. If the hook printed nothing, there are no open notes (or gh isn't signed in:
+`gh api "repos/LambTjops/claudeworkeragent/issues?labels=note"` checks).
